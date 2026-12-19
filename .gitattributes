@@ -3,6 +3,16 @@
 ###############################################################################
 * text=auto
 
+# C# nyelv felismerésének kényszerítése a GitHubon
+*.cs linguist-detectable=true
+*.cs linguist-language=C#
+
+# Projekt- és segédfájlok kizárása a statisztikából (hogy ne torzítsák az arányt)
+*.csproj linguist-detectable=false
+*.sln linguist-detectable=false
+*.resx linguist-generated=true
+*.Designer.cs linguist-generated=true
+
 ###############################################################################
 # Set default behavior for command prompt diff.
 #
